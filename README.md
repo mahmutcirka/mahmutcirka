@@ -4,14 +4,14 @@
 
 **Cyber Security Engineer × Full-Stack Developer — Türkiye**
 
-[![Typing SVG](https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=20&duration=2600&pause=900&color=00E5A0&center=true&vCenter=true&width=560&lines=Network+Security+%26+Monitoring;Security+Tooling+in+Rust;Full-Stack+Systems+Engineering;Build+%E2%80%A2+Break+%E2%80%A2+Defend)](https://mahmutcirka.me)
+[![Typing SVG](https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=20&duration=2600&pause=900&color=00E5A0&center=true&vCenter=true&width=560&lines=Security+Researcher;Hardware+Enthusiast;Vibe+Coder;Full-Stack+Developer;Build+%E2%80%A2+Break+%E2%80%A2+Defend)](https://mahmutcirka.me)
 
 [![Website](https://img.shields.io/badge/mahmutcirka.me-02040A?style=for-the-badge&logo=googlechrome&logoColor=00E5A0)](https://mahmutcirka.me)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/mahmut-%C3%A7irka-549772280/)
 [![Instagram](https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white)](https://www.instagram.com/mahmutcrka/)
 [![Email](https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:mahmutcirka882@gmail.com)
 
-`SYSTEMS OPERATIONAL` · `39.9°N 32.8°E — TÜRKİYE` · `OPEN TO WORK`
+`SYSTEMS OPERATIONAL` · `OPEN TO WORK`
 
 </div>
 
@@ -95,20 +95,7 @@ Step-by-step breakdowns of Capture The Flag challenges: methodology, tooling cho
 
 ---
 
-## 04 // ACTIVITY
-
-<div align="center">
-
-<img height="165" src="https://github-readme-stats.vercel.app/api?username=mahmutcirka&show_icons=true&hide_border=true&bg_color=02040A&title_color=00E5A0&icon_color=00E5A0&text_color=C9D1D9&include_all_commits=true&count_private=true" />
-<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=mahmutcirka&layout=compact&hide_border=true&bg_color=02040A&title_color=00E5A0&text_color=C9D1D9&langs_count=8" />
-
-<img width="98%" src="https://github-readme-activity-graph.vercel.app/graph?username=mahmutcirka&bg_color=02040A&color=C9D1D9&line=00E5A0&point=FFFFFF&area=true&hide_border=true" />
-
-</div>
-
----
-
-## 05 // CONTACT
+## 04 // CONTACT
 
 Project proposals, collaborations, CTF teams, or just a hello — the channel is open.
 
