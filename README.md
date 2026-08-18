@@ -19,7 +19,7 @@
 
 ## 01 // PROFILE
 
-I'm **Mahmut Çırka**, a cyber security student and full-stack developer from Türkiye. I build and defend digital infrastructure — real-time network monitoring platforms, asynchronous security tooling written in Rust, and modern web systems on the NestJS / Next.js stack.
+I'm **Mahmut Çirka**, a cyber security student and full-stack developer from Türkiye. I build and defend digital infrastructure — real-time network monitoring platforms, asynchronous security tooling written in Rust, and modern web systems on the NestJS / Next.js stack.
 
 My work spans the full spectrum: collecting SNMP telemetry from live network devices, designing resilient backend architectures, and writing reconnaissance engines for infrastructure security. I treat secure systems and well-crafted products as the same discipline.
 
@@ -30,17 +30,17 @@ My work spans the full spectrum: collecting SNMP telemetry from live network dev
 - 🌐 Portfolio & contact → **[mahmutcirka.me](https://mahmutcirka.me)**
 
 <details>
-<summary><b>🇹🇷 Türkçe — Mahmut Çırka kimdir?</b></summary>
+<summary><b>🇹🇷 Türkçe — Mahmut Çirka kimdir?</b></summary>
 
 <br>
 
-**Mahmut Çırka**, Türkiye'de yaşayan bir siber güvenlik öğrencisi ve full-stack yazılım geliştiricisidir. Ağ güvenliği, sızma testleri ve güvenlik araçları geliştirme alanlarında çalışır.
+**Mahmut Çirka**, Türkiye'de yaşayan bir siber güvenlik öğrencisi ve full-stack yazılım geliştiricisidir. Ağ güvenliği, sızma testleri ve güvenlik araçları geliştirme alanlarında çalışır.
 
 Başlıca uzmanlık alanları ağ izleme sistemleri (SNMP tabanlı telemetri toplama, topoloji haritalama, gerçek zamanlı alarm üretimi), Rust dilinde asenkron güvenlik araçları geliştirme, ve NestJS / Next.js / PostgreSQL yığınıyla ölçeklenebilir backend mimarileri kurmaktır.
 
 Geliştirdiği başlıca projeler arasında kurumsal ağ izleme platformu **TechXMS NMS** ve Rust ile yazılmış keşif motoru **ISU-SecOps-Engine** bulunur. Kişisel web sitesi ve portfolyosu [mahmutcirka.me](https://mahmutcirka.me) adresindedir.
 
-*Adının farklı yazımları: Mahmut Çırka, Mahmut Çirka, Mahmut Cirka.*
+
 
 </details>
 
@@ -112,6 +112,6 @@ Anahtarını oluşturunca bu satırı yorumdan çıkar ve yukarıya taşı.
 <div align="center">
 <br>
 
-`© 2026 Mahmut Çırka — designed & engineered with intent`
+`© 2026 Mahmut Çirka — designed & engineered with intent`
 
 </div>
