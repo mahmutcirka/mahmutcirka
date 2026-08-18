@@ -1,6 +1,6 @@
 <div align="center">
 
-# Mahmut Çırka
+# Mahmut Çirka
 
 **Cyber Security Engineer × Full-Stack Developer — Türkiye**
 
